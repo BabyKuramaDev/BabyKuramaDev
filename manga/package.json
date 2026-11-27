@@ -1,0 +1,13 @@
+{
+  "name": "manga-readme",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "@fontsource/noto-sans-symbols-2": "5.3.0",
+    "@fontsource/shantell-sans": "5.3.0",
+    "opentype.js": "2.0.0"
+  }
+}
