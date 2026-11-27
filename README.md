@@ -4,7 +4,5 @@
 </p>
 
 <p align="center">
-  <a href="https://cazaton.com.ar/">cazaton.com.ar</a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="mailto:jeronimoledesma0@gmail.com">Email</a>
+  <a href="mailto:babykuramadev@gmail.com">Email</a>
 </p>
